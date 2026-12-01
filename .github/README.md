@@ -37,5 +37,9 @@ Deleting or renaming a file breaks its link.
 | /files/campus-chat-plus-pricing.pdf | Campus Chat Plus pricing brochure |
 | /files/data-bridge-pricing.pdf | Data Bridge pricing brochure |
 | /files/montgomery-county-customer-story.pdf | Montgomery County, MD customer story (Accessibility) |
+| /files/campusmind-vpat-508.pdf | VPAT, Revised Section 508 edition (VPAT 2.4, Nov 24, 2026) |
+| /files/campusmind-vpat-wcag.pdf | VPAT, WCAG edition (VPAT 2.5, Nov 30, 2026) |
+| /files/campusmind-hecvat.xlsx | HECVAT 4.1.6 spreadsheet (Nov 24, 2026) |
+| /files/campusmind-hecvat.pdf | HECVAT 4.1.6, PDF version (Nov 24, 2026) |
 
 Each pricing brochure also has a print version at the same name ending in `-print.pdf`, for example `/files/retention-agent-pricing-print.pdf`.
