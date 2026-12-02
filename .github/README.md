@@ -40,5 +40,6 @@ Deleting or renaming a file breaks its link.
 | /files/campusmind-vpat-508.pdf | VPAT, Revised Section 508 edition (VPAT 2.4, Nov 24, 2026) |
 | /files/campusmind-vpat-wcag.pdf | VPAT, WCAG edition (VPAT 2.5, Nov 30, 2026) |
 | /files/campusmind-hecvat.pdf | HECVAT 4.1.6 (Nov 24, 2026), PDF only |
+| /files/royal-cyber-mutual-nda.docx | Royal Cyber Mutual NDA, US template (Aug 2026). Word file so the other party can fill it in |
 
 Each pricing brochure also has a print version at the same name ending in `-print.pdf`, for example `/files/retention-agent-pricing-print.pdf`.
