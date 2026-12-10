@@ -37,6 +37,7 @@ Deleting or renaming a file breaks its link.
 | /files/campus-chat-plus-pricing.pdf | Campus Chat Plus pricing brochure |
 | /files/data-bridge-pricing.pdf | Data Bridge pricing brochure |
 | /files/montgomery-county-customer-story.pdf | Montgomery County, MD customer story (Accessibility) |
+| /files/customer-stories/ | Customer stories web page (Texas Roadhouse, Tulane, Portillo's, Arxium). A page, not a PDF, so it opens in the browser when the QR code on the Naperville forum slides is scanned |
 | /files/campusmind-vpat-508.pdf | VPAT, Revised Section 508 edition (VPAT 2.4, Nov 24, 2026) |
 | /files/campusmind-vpat-wcag.pdf | VPAT, WCAG edition (VPAT 2.5, Nov 30, 2026) |
 | /files/campusmind-hecvat.pdf | HECVAT 4.1.6 (Nov 24, 2026), PDF only |
